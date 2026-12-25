@@ -1,0 +1,170 @@
+:root {
+    --navy: #17233e;
+    --teal: #0e7490;
+    --purple: #7c3aed;
+    --blue: #2563eb;
+    --page-bg: #eef2f7;
+    --white: #ffffff;
+}
+
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: var(--page-bg);
+    color: var(--navy);
+}
+
+[data-testid="stHeader"] {
+    background: var(--navy);
+}
+
+[data-testid="stHeader"] *,
+[data-testid="stToolbar"] *,
+[data-testid="stDecoration"] * {
+    color: var(--white);
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stApp h6,
+.stApp p,
+.stApp label,
+.stApp [data-testid="stMarkdownContainer"],
+.stApp [data-testid="stCaptionContainer"] {
+    color: var(--navy);
+}
+
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] span,
+[data-testid="stWidgetLabel"] label {
+    color: var(--navy) !important;
+}
+
+.hero {
+    padding: 1.25rem 1.5rem;
+    margin: 0 0 1.25rem;
+    border-radius: 0.75rem;
+    color: var(--white);
+    background: var(--navy);
+}
+
+.hero h1 {
+    margin: 0;
+    color: var(--white);
+}
+
+.hero p {
+    margin: 0.35rem 0 0;
+    color: #dbeafe;
+}
+
+.stock-card {
+    min-height: 8rem;
+    padding: 1.1rem 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.65rem;
+    color: var(--navy);
+    text-align: center;
+}
+
+.stock-ready {
+    background: #bbf7d0;
+}
+
+.stock-low {
+    background: #fde68a;
+}
+
+.stock-empty {
+    background: #fecaca;
+}
+
+.blood-group {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.blood-units {
+    margin: 0.3rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+[data-testid="stForm"] {
+    border: 1px solid #dbe2ec;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    background: var(--white);
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox [data-baseweb="select"] > div,
+.stTextArea textarea {
+    color: var(--navy) !important;
+    background: var(--white) !important;
+}
+
+.stRadio [role="radiogroup"] label,
+.stRadio [role="radiogroup"] label p,
+.stRadio [role="radio"] p {
+    color: var(--navy) !important;
+}
+
+div[data-testid="stHorizontalBlock"] [data-baseweb="radio"] * {
+    color: var(--navy);
+}
+
+.stButton button,
+.stFormSubmitButton button {
+    border: 0;
+    border-radius: 0.45rem;
+    color: var(--white) !important;
+    background: var(--blue) !important;
+    font-weight: 700;
+}
+
+.stButton button:hover,
+.stFormSubmitButton button:hover {
+    background: var(--teal) !important;
+    color: var(--white) !important;
+}
+
+.stButton button:focus,
+.stFormSubmitButton button:focus {
+    box-shadow: 0 0 0 0.15rem rgba(37, 99, 235, 0.25);
+}
+
+[data-testid="stDataFrame"],
+[data-testid="stDataFrame"] * {
+    color: var(--navy);
+}
+
+.stAlert,
+.stAlert p,
+.stAlert span,
+.stAlert label,
+[data-testid="stNotification"] {
+    color: var(--navy) !important;
+}
+
+.stSuccess {
+    color: #166534;
+}
+
+.stError {
+    color: #991b1b;
+}
+
+.app-footer {
+    margin-top: 2rem;
+    padding: 0.6rem 1rem;
+    border-top: 1px solid #dbe2ec;
+    color: #64748b;
+    font-size: 0.75rem;
+    text-align: center;
+}
