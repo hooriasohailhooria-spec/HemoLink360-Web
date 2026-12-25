@@ -39,7 +39,6 @@ def main():
         "<p>Smart Blood Bank Management System</p></div>",
         unsafe_allow_html=True,
     )
-    st.warning("Educational simulation only — not for clinical use.")
 
     try:
         data, save_data = _get_data()
@@ -76,6 +75,11 @@ def main():
         st.write("Verification and issuance history")
         st.dataframe(data["verifications"], width="stretch")
         st.dataframe(data["issuances"], width="stretch")
+
+    st.markdown(
+        '<div class="app-footer">Educational simulation only — not for clinical use.</div>',
+        unsafe_allow_html=True,
+    )
 
 
 if __name__ == "__main__":
