@@ -1,0 +1,61 @@
+.stApp {
+    background: #eef2f7;
+}
+
+[data-testid="stHeader"] {
+    background: #17233e;
+}
+
+[data-testid="stHeader"] * {
+    color: #ffffff;
+}
+
+.hero {
+    padding: 1.25rem 1.5rem;
+    margin: 0 0 1.25rem;
+    border-radius: 0.75rem;
+    color: #ffffff;
+    background: #17233e;
+}
+
+.hero h1 {
+    margin: 0;
+    color: #ffffff;
+}
+
+.hero p {
+    margin: 0.35rem 0 0;
+    color: #dbeafe;
+}
+
+.stock-card {
+    min-height: 8rem;
+    padding: 1.1rem 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0.65rem;
+    color: #17233e;
+    text-align: center;
+}
+
+.stock-ready {
+    background: #bbf7d0;
+}
+
+.stock-low {
+    background: #fde68a;
+}
+
+.stock-empty {
+    background: #fecaca;
+}
+
+.blood-group {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.blood-units {
+    margin: 0.3rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
